@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-white
+    relative font-sans h-screen
+    overflow-x-hidden
+  }
+}
+.section-padding {
+  @apply py-20;
+}
+
+.flex-center {
+  @apply flex justify-center items-center;
+}
+
+/* Simulating your 12-column grid system */
+.grid-12-cols {
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-8;
+}
+
+/* Card Styling */
+.card-border {
+  @apply border border-gray-800 bg-[#111] shadow-2xl;
+}
+
+/* Input Fields */
+input, textarea {
+  @apply w-full bg-[#1a1a1a] border border-gray-700 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#e99b63] transition-colors mt-2;
+}
+
+label {
+  @apply text-sm font-medium text-gray-400 uppercase tracking-wider;
+}
+
+/* Button & Arrow Animation */
+.cta-button {
+  @apply relative flex items-center gap-3 bg-black hover:bg-gray-500 text-orange-400 px-8 py-3 rounded-full font-bold transition-all duration-300 w-fit cursor-pointer mt-4;
+}
+
+.arrow-wrapper img {
+  @apply w-4 h-4 invert; /* Invert makes black svg white */
+}
