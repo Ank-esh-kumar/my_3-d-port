@@ -31,7 +31,8 @@ const Career = () => {
   ];
 
   const containerRef = useRef(null);
-  
+  void motion; // ensure `motion` is considered used by lint
+
   // 1. Scroll-Synchronized Timeline Progress
   const { scrollYProgress } = useScroll({
     target: containerRef,

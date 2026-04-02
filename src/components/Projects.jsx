@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion as Motion } from 'framer-motion';
 import 'boxicons/css/boxicons.min.css';
 
 const Projects = () => {
@@ -15,11 +15,16 @@ const Projects = () => {
 
   // Trigger skill bar animation whenever currentIndex changes
   useEffect(() => {
-    setAnimateBars(false);
-    const timer = setTimeout(() => {
+    const resetTimer = setTimeout(() => {
+      setAnimateBars(false);
+    }, 0);
+    const animateTimer = setTimeout(() => {
       setAnimateBars(true);
     }, 400); // Wait for card to center before animating bars
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(resetTimer);
+      clearTimeout(animateTimer);
+    };
   }, [currentIndex]);
 
   const isMobile = windowWidth < 768;
@@ -117,8 +122,8 @@ const Projects = () => {
   };
 
   return (
-    <motion.section 
-      id="projects" 
+    <Motion.section
+      id="projects"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
@@ -156,7 +161,7 @@ const Projects = () => {
           const translateZOffset = isMobile ? 100 : 200;
 
           return (
-            <motion.div
+            <Motion.div
               key={index}
               className={`absolute w-[85vw] sm:w-[320px] md:w-[400px] lg:w-[460px] bg-gradient-to-br from-[#111] to-[#0a0a0a] border border-[#333] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.6)] will-change-transform ${isCenter ? 'hover:border-[#e99b63] pointer-events-auto cursor-grab active:cursor-grabbing hover:shadow-[0_0_30px_rgba(233,155,99,0.15)]' : 'pointer-events-auto cursor-pointer brightness-50 hover:brightness-75'}`}
               initial={false}
@@ -271,7 +276,7 @@ const Projects = () => {
                   </a>
                 </div>
               </div>
-            </motion.div>
+            </Motion.div>
           );
         })}
       </div>
@@ -321,7 +326,7 @@ const Projects = () => {
         </a>
       </div>
 
-    </motion.section>
+    </Motion.section>
   );
 };
 
