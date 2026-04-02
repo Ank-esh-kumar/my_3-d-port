@@ -4,7 +4,6 @@ import 'boxicons/css/boxicons.min.css';
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [displayText, setDisplayText] = useState('');
-  const [showCursor, setShowCursor] = useState(true);
   const fullText = "PORTFOLIO";
 
   const toggleMenu = () => {
@@ -17,7 +16,6 @@ const Header = () => {
 
     const startAnimation = () => {
       let currentIndex = 0;
-      setShowCursor(true); // Ensure cursor is visible/blinking at start
 
       const typeChar = () => {
         if (currentIndex <= fullText.length) {
@@ -49,8 +47,6 @@ const Header = () => {
       {/* Typewriter Logo */}
       <h1 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tighter m-0 bg-gradient-to-r from-white via-gray-200 to-gray-400 bg-clip-text text-transparent cursor-pointer transition-all duration-500 ease-out hover:from-[#e99b63] hover:to-white hover:tracking-widest hover:drop-shadow-[0_0_15px_rgba(233,155,99,0.5)]">
         {displayText}
-        {/* Blinking Cursor */}
-        <span className={`inline-block w-1 h-8 md:h-10 ml-1 bg-[#e99b63] align-middle ${showCursor ? 'animate-blink' : 'hidden'}`}></span>
       </h1>
 
       {/* Desktop Navigation */}
@@ -94,17 +90,6 @@ const Header = () => {
           <a onClick={toggleMenu} className="tracking-wider text-[#e99b63] font-bold mt-4 border border-[#e99b63] px-6 py-2 rounded-full hover:bg-[#e99b63] hover:text-black transition-all" href="#contact">Get In Touch</a> 
         </nav>
       </div>
-
-      {/* Custom Keyframes for Blink */}
-      <style>{`
-        @keyframes blink {
-          0%, 100% { opacity: 1; }
-          50% { opacity: 0; }
-        }
-        .animate-blink {
-          animation: blink 1s step-end infinite;
-        }
-      `}</style>
 
     </header>
   )

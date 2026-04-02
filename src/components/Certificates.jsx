@@ -30,7 +30,7 @@ const Certificates = () => {
 
   const achievements = [
     {
-      title: "1st Place - Global AI Hackathon",
+      title: "Participated in Global AI Hackathon",
       organization: "TechGurus Inc.",
       description: "Built an AI-powered accessibility tool for the visually impaired.",
       icon: "bx-trophy",

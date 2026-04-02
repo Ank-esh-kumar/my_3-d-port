@@ -15,19 +15,17 @@ const ContactExperience = () => {
   }, []);
 
   return (
-    // Container ensures the model fills the available space
-    // min-h-[500px] prevents collapse on loading
-    <div className="w-full h-full min-h-[500px] bg-[#1a1a1a] relative overflow-hidden rounded-3xl">
+    // Removed bg-[#1a1a1a] and rounded-3xl to eliminate the "box" look
+    // Kept w-full h-full to maintain layout sizing
+    <div className="w-full h-full min-h-[500px] relative">
        
        {/* The Spline Viewer Custom Element */}
-       <spline-viewer
-        url="https://prod.spline.design/PgALpuLn5blx3FJJ/scene.splinecode"
-         // Ensure the viewer takes up the full container space
-         style={{ width: '100%', height: '100%' }}
-       />
+       <spline-viewer 
+        url="https://prod.spline.design/IXKnsyMwIpxBH2KZ/scene.splinecode"
+         // Ensure the viewer takes up the full container space and has a transparent background
+         style={{ width: '100%', height: '100%', background: 'transparent' }}
+       ></spline-viewer>
 
-       {/* Optional: Overlay to blend edges if the background color doesn't match perfectly */}
-       <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-[#111] via-transparent to-transparent opacity-20"></div>
     </div>
   );
 };

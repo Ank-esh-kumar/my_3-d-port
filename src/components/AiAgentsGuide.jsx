@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
+import AUTHOR_IMG from "../assets/prof.JPG";
 
 // === CONFIG ===
-const AUTHOR_IMG = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80";
 
 export default function AiAgentsGuide() {
   useEffect(() => {
@@ -16,7 +16,7 @@ export default function AiAgentsGuide() {
 
   return (
     <div className="min-h-screen bg-black text-white antialiased font-sans selection:bg-purple-500 selection:text-white">
-      
+
       {/* Background Ambience */}
       <div className="fixed top-0 right-0 w-[600px] h-[600px] bg-purple-600 opacity-[0.05] rounded-full blur-[150px] pointer-events-none"></div>
       <div className="fixed bottom-0 left-0 w-[500px] h-[500px] bg-indigo-900 opacity-[0.08] rounded-full blur-[120px] pointer-events-none"></div>
@@ -26,10 +26,10 @@ export default function AiAgentsGuide() {
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <a href="/" className="flex items-center gap-2 group cursor-pointer no-underline">
-                <div className="w-8 h-8 rounded-full bg-[#222] flex items-center justify-center group-hover:bg-purple-500 transition-colors">
-                    <i className='bx bx-chevron-left text-xl text-white'></i>
-                </div>
-                <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">Back to Portfolio</span>
+              <div className="w-8 h-8 rounded-full bg-[#222] flex items-center justify-center group-hover:bg-purple-500 transition-colors">
+                <i className='bx bx-chevron-left text-xl text-white'></i>
+              </div>
+              <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">Back to Portfolio</span>
             </a>
           </div>
           <div className="hidden md:flex items-center gap-6">
@@ -61,23 +61,23 @@ export default function AiAgentsGuide() {
               Moving beyond simple chatbots. Understanding how autonomous agents perceive, reason, and act to solve complex problems without human intervention.
             </p>
             <div className="flex gap-4">
-               <span className="px-4 py-2 rounded-full bg-purple-900/30 border border-purple-500/30 text-purple-300 text-xs font-mono">LLMs</span>
-               <span className="px-4 py-2 rounded-full bg-pink-900/30 border border-pink-500/30 text-pink-300 text-xs font-mono">AutoGPT</span>
-               <span className="px-4 py-2 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-300 text-xs font-mono">LangChain</span>
+              <span className="px-4 py-2 rounded-full bg-purple-900/30 border border-purple-500/30 text-purple-300 text-xs font-mono">LLMs</span>
+              <span className="px-4 py-2 rounded-full bg-pink-900/30 border border-pink-500/30 text-pink-300 text-xs font-mono">AutoGPT</span>
+              <span className="px-4 py-2 rounded-full bg-blue-900/30 border border-blue-500/30 text-blue-300 text-xs font-mono">LangChain</span>
             </div>
           </div>
 
           <div className="lg:col-span-5 relative z-10">
             <div className="rounded-3xl p-1 bg-gradient-to-br from-[#333] to-black">
-                <div className="rounded-[1.3rem] p-8 bg-[#111] relative overflow-hidden group min-h-[300px] flex items-center justify-center">
-                    <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"></div>
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-purple-600 rounded-full blur-[60px] opacity-30 animate-pulse"></div>
-                    <div className="relative z-10 text-center">
-                        <i className='bx bx-bot text-6xl text-purple-400 mb-4'></i>
-                        <h3 className="text-2xl font-bold text-white">Autonomous</h3>
-                        <p className="text-gray-500 text-sm">Goal-Oriented Behavior</p>
-                    </div>
+              <div className="rounded-[1.3rem] p-8 bg-[#111] relative overflow-hidden group min-h-[300px] flex items-center justify-center">
+                <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"></div>
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-purple-600 rounded-full blur-[60px] opacity-30 animate-pulse"></div>
+                <div className="relative z-10 text-center">
+                  <i className='bx bx-bot text-6xl text-purple-400 mb-4'></i>
+                  <h3 className="text-2xl font-bold text-white">Autonomous</h3>
+                  <p className="text-gray-500 text-sm">Goal-Oriented Behavior</p>
                 </div>
+              </div>
             </div>
           </div>
         </div>
@@ -110,41 +110,41 @@ export default function AiAgentsGuide() {
                 <span className="p-2 rounded-lg bg-purple-900/30 text-purple-400 border border-purple-500/20"><i className='bx bx-network-chart text-2xl'></i></span>
                 <h3 className="text-2xl font-bold text-white">The Agent Loop</h3>
               </div>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-                  <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center">
-                      <i className='bx bx-show text-3xl text-blue-400 mb-2'></i>
-                      <h4 className="font-bold text-white">Perception</h4>
-                      <p className="text-xs text-gray-500 mt-2">Reading environment, inputs, and API responses.</p>
-                  </div>
-                  <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center relative overflow-hidden">
-                      <div className="absolute inset-0 bg-purple-500/5"></div>
-                      <i className='bx bx-brain text-3xl text-purple-400 mb-2'></i>
-                      <h4 className="font-bold text-white">Brain (LLM)</h4>
-                      <p className="text-xs text-gray-500 mt-2">Reasoning, planning, and decision making.</p>
-                  </div>
-                  <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center">
-                      <i className='bx bx-rocket text-3xl text-pink-400 mb-2'></i>
-                      <h4 className="font-bold text-white">Action</h4>
-                      <p className="text-xs text-gray-500 mt-2">Using tools, searching web, executing code.</p>
-                  </div>
+                <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center">
+                  <i className='bx bx-show text-3xl text-blue-400 mb-2'></i>
+                  <h4 className="font-bold text-white">Perception</h4>
+                  <p className="text-xs text-gray-500 mt-2">Reading environment, inputs, and API responses.</p>
+                </div>
+                <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center relative overflow-hidden">
+                  <div className="absolute inset-0 bg-purple-500/5"></div>
+                  <i className='bx bx-brain text-3xl text-purple-400 mb-2'></i>
+                  <h4 className="font-bold text-white">Brain (LLM)</h4>
+                  <p className="text-xs text-gray-500 mt-2">Reasoning, planning, and decision making.</p>
+                </div>
+                <div className="p-6 rounded-xl bg-[#111] border border-[#222] text-center">
+                  <i className='bx bx-rocket text-3xl text-pink-400 mb-2'></i>
+                  <h4 className="font-bold text-white">Action</h4>
+                  <p className="text-xs text-gray-500 mt-2">Using tools, searching web, executing code.</p>
+                </div>
               </div>
 
               <div className="bg-[#0a0a0a] rounded-xl overflow-hidden border border-[#222] shadow-2xl">
                 <div className="flex items-center justify-between px-4 py-2 bg-[#1a1a1a] border-b border-[#222]">
-                    <span className="text-xs font-mono text-gray-500">AgentLogic.py</span>
+                  <span className="text-xs font-mono text-gray-500">AgentLogic.py</span>
                 </div>
                 <div className="p-6 overflow-x-auto">
-                    <pre className="text-sm font-mono leading-relaxed">
-                        <span className="text-purple-400">while</span> goal_not_met:<br/>
-                        {'  '}observation = env.read()<br/>
-                        {'  '}thought = llm.reason(observation, memory)<br/>
-                        {'  '}action = llm.decide_action(thought)<br/>
-                        {'  '}<br/>
-                        {'  '}<span className="text-gray-500"># Execute tool (e.g. Google Search)</span><br/>
-                        {'  '}result = tools.execute(action)<br/>
-                        {'  '}memory.add(observation, action, result)
-                    </pre>
+                  <pre className="text-sm font-mono leading-relaxed">
+                    <span className="text-purple-400">while</span> goal_not_met:<br />
+                    {'  '}observation = env.read()<br />
+                    {'  '}thought = llm.reason(observation, memory)<br />
+                    {'  '}action = llm.decide_action(thought)<br />
+                    {'  '}<br />
+                    {'  '}<span className="text-gray-500"># Execute tool (e.g. Google Search)</span><br />
+                    {'  '}result = tools.execute(action)<br />
+                    {'  '}memory.add(observation, action, result)
+                  </pre>
                 </div>
               </div>
             </section>

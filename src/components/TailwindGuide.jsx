@@ -1,8 +1,8 @@
 import React, { useEffect } from "react";
+import AUTHOR_IMG from "../assets/prof.JPG";
 
 // === CONFIG ===
-const AUTHOR_IMG = "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80";
-const PDF_DOWNLOAD = "#"; 
+const PDF_DOWNLOAD = "#";
 
 export default function TailwindGuide() {
   useEffect(() => {
@@ -17,7 +17,7 @@ export default function TailwindGuide() {
 
   return (
     <div className="min-h-screen bg-black text-white antialiased font-sans selection:bg-[#e99b63] selection:text-black">
-      
+
       {/* Background Ambience */}
       <div className="fixed top-0 left-0 w-[500px] h-[500px] bg-[#06b6d4] opacity-[0.05] rounded-full blur-[120px] pointer-events-none"></div>
       <div className="fixed bottom-0 right-0 w-[500px] h-[500px] bg-[#e99b63] opacity-[0.05] rounded-full blur-[120px] pointer-events-none"></div>
@@ -27,10 +27,10 @@ export default function TailwindGuide() {
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <a href="/" className="flex items-center gap-2 group cursor-pointer no-underline">
-                <div className="w-8 h-8 rounded-full bg-[#222] flex items-center justify-center group-hover:bg-[#e99b63] transition-colors">
-                    <i className='bx bx-chevron-left text-xl text-white group-hover:text-black'></i>
-                </div>
-                <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">Back to Portfolio</span>
+              <div className="w-8 h-8 rounded-full bg-[#222] flex items-center justify-center group-hover:bg-[#e99b63] transition-colors">
+                <i className='bx bx-chevron-left text-xl text-white group-hover:text-black'></i>
+              </div>
+              <span className="text-sm font-medium text-gray-400 group-hover:text-white transition-colors">Back to Portfolio</span>
             </a>
           </div>
 
@@ -71,25 +71,25 @@ export default function TailwindGuide() {
 
           <div className="lg:col-span-5 relative z-10">
             <div className="rounded-3xl p-1 bg-gradient-to-br from-[#333] to-black">
-                <div className="rounded-[1.3rem] p-8 bg-[#111] relative overflow-hidden group">
-                    <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500 rounded-full blur-[80px] opacity-20 group-hover:opacity-40 transition-opacity"></div>
-                    <div className="flex items-center gap-4 relative z-10 mb-8">
-                        <div className="w-16 h-16 rounded-2xl bg-[#1a1a1a] border border-[#333] flex items-center justify-center text-cyan-400">
-                        <i className='bx bxl-tailwind-css text-4xl animate-pulse'></i>
-                        </div>
-                        <div>
-                        <div className="text-xl font-bold text-white">Modern UI</div>
-                        <div className="text-sm text-gray-500">Utility-First Architecture</div>
-                        </div>
-                    </div>
-                    <div className="space-y-3">
-                        <div className="h-2 w-full bg-[#222] rounded-full overflow-hidden">
-                            <div className="h-full w-3/4 bg-cyan-500"></div>
-                        </div>
-                        <div className="h-2 w-2/3 bg-[#222] rounded-full"></div>
-                        <div className="h-2 w-1/2 bg-[#222] rounded-full"></div>
-                    </div>
+              <div className="rounded-[1.3rem] p-8 bg-[#111] relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500 rounded-full blur-[80px] opacity-20 group-hover:opacity-40 transition-opacity"></div>
+                <div className="flex items-center gap-4 relative z-10 mb-8">
+                  <div className="w-16 h-16 rounded-2xl bg-[#1a1a1a] border border-[#333] flex items-center justify-center text-cyan-400">
+                    <i className='bx bxl-tailwind-css text-4xl animate-pulse'></i>
+                  </div>
+                  <div>
+                    <div className="text-xl font-bold text-white">Modern UI</div>
+                    <div className="text-sm text-gray-500">Utility-First Architecture</div>
+                  </div>
                 </div>
+                <div className="space-y-3">
+                  <div className="h-2 w-full bg-[#222] rounded-full overflow-hidden">
+                    <div className="h-full w-3/4 bg-cyan-500"></div>
+                  </div>
+                  <div className="h-2 w-2/3 bg-[#222] rounded-full"></div>
+                  <div className="h-2 w-1/2 bg-[#222] rounded-full"></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -123,31 +123,31 @@ export default function TailwindGuide() {
                 <h3 className="text-2xl font-bold text-white">The Utility-First Workflow</h3>
               </div>
               <p className="text-gray-400 mb-6">Instead of inventing class names like <code>.sidebar-inner-wrapper</code>, you simply apply the styles you need.</p>
-              
+
               <div className="bg-[#0a0a0a] rounded-xl overflow-hidden border border-[#222] shadow-2xl">
                 <div className="flex items-center justify-between px-4 py-2 bg-[#1a1a1a] border-b border-[#222]">
-                    <span className="text-xs font-mono text-gray-500">CardComponent.jsx</span>
+                  <span className="text-xs font-mono text-gray-500">CardComponent.jsx</span>
                 </div>
                 <div className="p-6 overflow-x-auto">
-                    <pre className="text-sm font-mono leading-relaxed">
-                        <span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">p-6 max-w-sm mx-auto bg-white rounded-xl shadow-lg flex items-center space-x-4</span>"<span className="text-blue-300">&gt;</span>
-                        <br/>
-                        {'  '}<span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">shrink-0</span>"<span className="text-blue-300">&gt;</span>
-                        <br/>
-                        {'    '}<span className="text-blue-300">&lt;img</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">h-12 w-12</span>" <span className="text-purple-300">src</span>="..." <span className="text-blue-300">/&gt;</span>
-                        <br/>
-                        {'  '}<span className="text-blue-300">&lt;/div&gt;</span>
-                        <br/>
-                        {'  '}<span className="text-blue-300">&lt;div&gt;</span>
-                        <br/>
-                        {'    '}<span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">text-xl font-medium text-black</span>"<span className="text-blue-300">&gt;</span>ChitChat<span className="text-blue-300">&lt;/div&gt;</span>
-                        <br/>
-                        {'    '}<span className="text-blue-300">&lt;p</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">text-slate-500</span>"<span className="text-blue-300">&gt;</span>You have a new message!<span className="text-blue-300">&lt;/p&gt;</span>
-                        <br/>
-                        {'  '}<span className="text-blue-300">&lt;/div&gt;</span>
-                        <br/>
-                        <span className="text-blue-300">&lt;/div&gt;</span>
-                    </pre>
+                  <pre className="text-sm font-mono leading-relaxed">
+                    <span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">p-6 max-w-sm mx-auto bg-white rounded-xl shadow-lg flex items-center space-x-4</span>"<span className="text-blue-300">&gt;</span>
+                    <br />
+                    {'  '}<span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">shrink-0</span>"<span className="text-blue-300">&gt;</span>
+                    <br />
+                    {'    '}<span className="text-blue-300">&lt;img</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">h-12 w-12</span>" <span className="text-purple-300">src</span>="..." <span className="text-blue-300">/&gt;</span>
+                    <br />
+                    {'  '}<span className="text-blue-300">&lt;/div&gt;</span>
+                    <br />
+                    {'  '}<span className="text-blue-300">&lt;div&gt;</span>
+                    <br />
+                    {'    '}<span className="text-blue-300">&lt;div</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">text-xl font-medium text-black</span>"<span className="text-blue-300">&gt;</span>ChitChat<span className="text-blue-300">&lt;/div&gt;</span>
+                    <br />
+                    {'    '}<span className="text-blue-300">&lt;p</span> <span className="text-purple-300">className</span>="<span className="text-cyan-300">text-slate-500</span>"<span className="text-blue-300">&gt;</span>You have a new message!<span className="text-blue-300">&lt;/p&gt;</span>
+                    <br />
+                    {'  '}<span className="text-blue-300">&lt;/div&gt;</span>
+                    <br />
+                    <span className="text-blue-300">&lt;/div&gt;</span>
+                  </pre>
                 </div>
               </div>
             </section>
@@ -176,20 +176,20 @@ export default function TailwindGuide() {
               </p>
               <div className="bg-[#0a0a0a] rounded-xl overflow-hidden border border-[#222] shadow-2xl">
                 <div className="flex items-center justify-between px-4 py-2 bg-[#1a1a1a] border-b border-[#222]">
-                    <span className="text-xs font-mono text-gray-500">tailwind.config.js</span>
+                  <span className="text-xs font-mono text-gray-500">tailwind.config.js</span>
                 </div>
                 <div className="p-6 overflow-x-auto">
-                    <pre className="text-sm font-mono leading-relaxed text-gray-300">
-                        module.exports = {'{'}<br/>
-                        {'  '}theme: {'{'}<br/>
-                        {'    '}extend: {'{'}<br/>
-                        {'      '}colors: {'{'}<br/>
-                        {'        '}<span className="text-cyan-400">'brand-orange'</span>: <span className="text-green-400">'#e99b63'</span>,<br/>
-                        {'      '}{'}'}<br/>
-                        {'    '}{'}'}<br/>
-                        {'  '}{'}'}<br/>
-                        {'}'}
-                    </pre>
+                  <pre className="text-sm font-mono leading-relaxed text-gray-300">
+                    module.exports = {'{'}<br />
+                    {'  '}theme: {'{'}<br />
+                    {'    '}extend: {'{'}<br />
+                    {'      '}colors: {'{'}<br />
+                    {'        '}<span className="text-cyan-400">'brand-orange'</span>: <span className="text-green-400">'#e99b63'</span>,<br />
+                    {'      '}{'}'}<br />
+                    {'    '}{'}'}<br />
+                    {'  '}{'}'}<br />
+                    {'}'}
+                  </pre>
                 </div>
               </div>
             </section>
