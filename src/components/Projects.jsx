@@ -77,7 +77,7 @@ const Projects = () => {
         { name: "CSS", percentage: 30, color: "#563d7c", icon: "bx bxl-css3" },
         { name: "GLSL", percentage: 10, color: "#438eff", icon: "bx bx-code-alt" }
       ],
-      links: { demo: "https://ankesh-port.netlify.app/", code: "https://github.com/Ank-esh-kumar/3-d-portfolio" }
+      links: { demo: "https://my-3-d-port-seven.vercel.app/", code: "https://github.com/Ank-esh-kumar/my_3-d-port" }
     },
     {
       title: "Web3 NFT Marketplace",
