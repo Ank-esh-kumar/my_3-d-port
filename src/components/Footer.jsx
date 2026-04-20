@@ -5,10 +5,10 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { name: "GitHub", icon: "bx bxl-github", url: "https://github.com/yourusername" },
-    { name: "LinkedIn", icon: "bx bxl-linkedin", url: "https://linkedin.com/in/yourusername" },
-    { name: "Twitter", icon: "bx bxl-twitter", url: "https://twitter.com/yourusername" },
-    { name: "Instagram", icon: "bx bxl-instagram", url: "https://instagram.com/yourusername" },
+    { name: "GitHub", icon: "bx bxl-github", url: "https://github.com/Ank-esh-kumar" },
+    { name: "LinkedIn", icon: "bx bxl-linkedin", url: "https://www.linkedin.com/in/ankesh-kumar-22e08/" },
+    { name: "Twitter", icon: "bx bxl-twitter", url: "https://x.com/Ankeshkuma54254" },
+    { name: "Instagram", icon: "bx bxl-instagram", url: "https://instagram.com/ankesh_kumar_singh___" },
     // { name: "Email", icon: "bx bx-envelope", url: "mailto:your@email.com" },
   ];
 

@@ -45,12 +45,12 @@ const Projects = () => {
         { name: "JavaScript", percentage: 30, color: "#f1e05a", icon: "bx bxl-javascript" },
         { name: "Jupyter", percentage: 15, color: "#DA5B0B", icon: "bx bxs-data" }
       ],
-      links: { demo: "#", code: "#" }
+      links: { demo: "https://duralux-admin-dashboard.netlify.app/", code: "https://github.com/Ank-esh-kumar/turbo-enigma" }
     },
     {
-      title: "FinTech Banking App",
-      description: "A secure, next-generation mobile banking application offering instant localized transfers and integrated smart budgeting analytics.",
-      image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      title: "sudoku Gaming webApp",
+      description: "Challenge your mind with our engaging Sudoku game! Choose from easy, medium, and hard puzzles to test your skills. Enjoy a sleek design, intuitive controls, and interactive hints to guide you. Play…",
+      image: "",
       tech: [
         { name: "Next.js", icon: "bx bxl-react" },
         { name: "PostgreSQL", icon: "bx bxl-postgresql" },
@@ -61,7 +61,7 @@ const Projects = () => {
         { name: "Tailwind", percentage: 20, color: "#38bdf8", icon: "bx bxl-tailwind-css" },
         { name: "SQL", percentage: 15, color: "#f29111", icon: "bx bx-data" }
       ],
-      links: { demo: "#", code: "#" }
+      links: { demo: "https://ank-esh-kumar.github.io/Sudoku-Game/", code: "https://github.com/Ank-esh-kumar/Sudoku-Game" }
     },
     {
       title: "Creative Portfolio",
@@ -77,7 +77,7 @@ const Projects = () => {
         { name: "CSS", percentage: 30, color: "#563d7c", icon: "bx bxl-css3" },
         { name: "GLSL", percentage: 10, color: "#438eff", icon: "bx bx-code-alt" }
       ],
-      links: { demo: "#", code: "#" }
+      links: { demo: "https://ankesh-port.netlify.app/", code: "https://github.com/Ank-esh-kumar/3-d-portfolio" }
     },
     {
       title: "Web3 NFT Marketplace",
@@ -316,7 +316,7 @@ const Projects = () => {
 
         {/* More Projects Button */}
         <a 
-          href="https://github.com/ankbe?tab=repositories" 
+          href="https://github.com/Ank-esh-kumar?tab=repositories" 
           target="_blank" 
           rel="noopener noreferrer"
           className="mt-8 md:mt-10 flex items-center gap-3 px-8 py-3.5 bg-transparent border border-[#333] rounded-full text-gray-300 font-semibold tracking-wider transition-all duration-300 hover:bg-[#e99b63] hover:text-black hover:border-[#e99b63] hover:shadow-[0_0_20px_rgba(233,155,99,0.4)] group z-20"

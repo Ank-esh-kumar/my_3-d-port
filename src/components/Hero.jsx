@@ -32,7 +32,7 @@ const Hero = () => {
           {/* Documentation Link (Google Drive) */}
           <a 
             className='group flex items-center gap-2 border border-[#2a2a2a] py-3 px-6 rounded-full text-sm sm:text-base font-semibold tracking-wider transition-all duration-300 hover:bg-[#1a1a1a] hover:border-gray-500' 
-            href="https://drive.google.com/file/d/YOUR_CV_LINK/view" 
+            href="https://drive.google.com/file/d/18qpCJxlsE67AsBBcEA3PG6w0sBrOT4W6/view?usp=sharing" 
             target="_blank" 
             rel="noopener noreferrer"
           >
